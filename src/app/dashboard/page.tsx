@@ -31,9 +31,6 @@ export default async function DashboardPage() {
             <p className="text-xl text-gray-600 dark:text-gray-300">
               Hola, <span className="font-semibold text-blue-600">{user.email}</span>
             </p>
-            <p className="text-gray-500 dark:text-gray-400 mt-2">
-              Esta es tu área privada. Solo usuarios autenticados pueden ver esta página.
-            </p>
           </div>
 
           {/* Dashboard Cards */}
